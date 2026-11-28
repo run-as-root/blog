@@ -5,9 +5,9 @@
 		"@tailwindcss/typography": "^0.4.1",
 		"autoprefixer": "^10.3.1",
 		"postcss": "^8.3.6",
-		"postcss-cli": "^8.3.1",
+		"postcss-cli": "^12.0.0",
 		"postcss-purgecss": "^1.0.0",
-		"tailwindcss": "^2.2.7"
+		"tailwindcss": "^4.3.5"
 	},
 	"name": "hugo-starter-tailwind-basic",
 	"version": "0.1.0"
